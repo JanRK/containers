@@ -1,5 +1,13 @@
 [
   {
+    "builtTag": "v0.4.20",
+    "resolved": {
+      "version": "v0.4.20"
+    },
+    "builtDigest": "sha256:07369d84aee21b203fba036c198a5c1cff0ce3c0ce91adca69158ddc8d0f7756",
+    "builtAt": "2026-12-01T15:19:31Z"
+  },
+  {
     "builtTag": "v0.4.19",
     "resolved": {
       "version": "v0.4.19"
