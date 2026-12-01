@@ -1,11 +1,11 @@
 {
-  "builtAt": "2026-11-29T16:50:46Z",
-  "builtDigest": "sha256:0289e2223da13c417c0fee8f118b7b12d835ff0cacf095cc135e4015a58e5a43",
-  "builtTag": "v1.19.0-sg4.3.1",
+  "builtAt": "2026-12-01T19:20:31Z",
+  "builtDigest": "sha256:60114c8c4568be7c015e1b31a40af742c60e4302b010488d6ef71297c176a56a",
+  "builtTag": "v1.19.0-sg4.4.0",
   "name": "airlock-camofox",
   "recipeDigest": "sha256:0aeaae4fe081519c93ff4bda426befecd97ac7c8ed4d676ebe75f07a14b2e21b",
   "resolved": {
     "camofox": "1.19.0",
-    "supergateway": "4.3.1"
+    "supergateway": "4.4.0"
   }
 }

@@ -1,5 +1,15 @@
 [
   {
+    "builtTag": "v1.19.0-sg4.4.0",
+    "resolved": {
+      "camofox": "1.19.0",
+      "supergateway": "4.4.0"
+    },
+    "builtDigest": "sha256:60114c8c4568be7c015e1b31a40af742c60e4302b010488d6ef71297c176a56a",
+    "builtAt": "2026-12-01T19:20:31Z",
+    "recipeDigest": "sha256:0aeaae4fe081519c93ff4bda426befecd97ac7c8ed4d676ebe75f07a14b2e21b"
+  },
+  {
     "builtTag": "v1.19.0-sg4.3.1",
     "resolved": {
       "camofox": "1.19.0",
