@@ -1,5 +1,18 @@
 [
   {
+    "builtTag": "v0.1.0-aoe1.26.0-m2026.12.0-b7.7.0-b0.1.0-b20261123",
+    "resolved": {
+      "version": "0.1.0",
+      "aoe": "1.26.0",
+      "mise": "2026.12.0",
+      "base": "v7.7.0-b0.1.0-b20261123",
+      "basestamp": "7.7.0-b0.1.0-b20261123"
+    },
+    "builtDigest": "sha256:8f923d0d7e1f649d82f55d440cea5f196e22a84e5bcfb22c970fc15e1c537280",
+    "builtAt": "2026-12-01T07:20:21Z",
+    "recipeDigest": "sha256:0eb071b895d27b0bb1e094221e717b132f896d4565636f2cae5322276444f0f4"
+  },
+  {
     "builtTag": "v0.1.0-aoe1.26.0-m2026.11.16-b7.7.0-b0.1.0-b20261123",
     "resolved": {
       "version": "0.1.0",
@@ -374,19 +387,6 @@
     },
     "builtDigest": "sha256:3ee3f24fc6e56467829b96009577be6c6c55df4958dfbe853a7d153708076b14",
     "builtAt": "2026-10-31T10:50:24Z",
-    "recipeDigest": "sha256:afccf5f0f2b3cd95577a7801d28fabd8ceb785e6ed0cca19a6825cdca9402bc2"
-  },
-  {
-    "builtTag": "v0.1.0-aoe1.21.0-m2026.10.24-b7.6.9-b0.1.0-r1-b20261027",
-    "resolved": {
-      "version": "0.1.0",
-      "aoe": "1.21.0",
-      "mise": "2026.10.24",
-      "base": "v7.6.9-b0.1.0-r1-b20261027",
-      "basestamp": "7.6.9-b0.1.0-r1-b20261027"
-    },
-    "builtDigest": "sha256:7acfae64420685d8a9c54e1f8c93c2e9c387accb1d8da85f11c7c4d906a005d6",
-    "builtAt": "2026-10-30T10:19:52Z",
     "recipeDigest": "sha256:afccf5f0f2b3cd95577a7801d28fabd8ceb785e6ed0cca19a6825cdca9402bc2"
   }
 ]
