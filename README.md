@@ -26,6 +26,7 @@ Dependent tags compose their own version with one stamp per direct base (for exa
 | --- | --- | --- |
 | `multica-agent` | `ghcr.io/janrk/multica-agent` | `m{multica}-o{opencode}-h{hermes}`, `latest` |
 | `airlock-base` | `ghcr.io/janrk/airlock-base` | `v{version}-m{mise}-b{pwsh-slim stamp}` (amd64, no front-end) |
+| `airlock-opencode-core` | `ghcr.io/janrk/airlock-opencode-core` | `v{opencode}-b{airlock-base stamp}` (amd64, opencode, no front-end) |
 
 `airlock-opencode` is no longer built; its package stays published because running airlock workspaces
 pull it by digest.

@@ -1,0 +1,34 @@
+name: airlock-opencode-core
+# opencode on airlock-base, with no front-end: built FROM by airlock-opencode-aoe (workspaces) and
+# airlock-opencode-t3 (hosts). The Dockerfile is the former airlock-opencode's, unchanged.
+mode: local-dockerfile
+registry: ghcr.io/janrk
+platforms:
+  - linux/amd64
+tagFormat: "v{opencode}-b{basestamp}"
+extraTags: []
+sources:
+  - id: opencode
+    method: npmPackage
+    link: "@opencode/cli"
+    range: "2.x"
+  - id: base
+    method: localJob
+    link: airlock-base
+  - id: basestamp
+    method: localJob
+    link: airlock-base
+    tagPrefixStrip: v
+buildArgs:
+  BASE_TAG: "{base}"
+  OPENCODE_VERSION: "{opencode}"
+test:
+  - entrypoint: opencode
+    args: ["--version"]
+  - entrypoint: sh
+    args: ["-c", "! command -v aoe >/dev/null 2>&1"]
+  - entrypoint: cat
+    args: ["/usr/local/share/airlock/image-family"]
+    expect: airlock-base
+  - entrypoint: sh
+    args: ["-c", "for tool in cloudflared tailscale; do command -v \"$tool\" >/dev/null 2>&1 && exit 1; done; exit 0"]
