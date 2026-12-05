@@ -1,0 +1,12 @@
+[
+  {
+    "builtTag": "aoe1.26.0-v2.4.5-b0.2.0-m2026.12.3-b7.7.0-b0.1.0-b20261123",
+    "resolved": {
+      "aoe": "1.26.0",
+      "core": "v2.4.5-b0.2.0-m2026.12.3-b7.7.0-b0.1.0-b20261123"
+    },
+    "builtDigest": "sha256:8ddcc1a1e21d1a764af60bad6a0d4ae7c24a739187ac517879f1d9b15318f107",
+    "builtAt": "2026-12-05T13:26:34Z",
+    "recipeDigest": "sha256:d1485b68d58156308609f5d1c2e16b24d8587f0e9f193498015faffcac679ba3"
+  }
+]
