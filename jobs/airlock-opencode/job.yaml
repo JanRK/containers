@@ -1,4 +1,9 @@
 name: airlock-opencode
+# Disabled 2026-12-05: replaced by airlock-opencode-core, with airlock-opencode-aoe (workspaces) and
+# airlock-opencode-t3 (hosts) on top of it.
+# Never delete the ghcr.io/janrk/airlock-opencode package or its versions: running airlock
+# workspaces pull it by digest until they are updated.
+enabled: false
 mode: local-dockerfile
 registry: ghcr.io/janrk
 platforms:

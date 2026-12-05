@@ -1,11 +1,9 @@
 ARG BASE_TAG=latest
 FROM ghcr.io/janrk/pwsh-slim:${BASE_TAG}
 
-ARG AOE_VERSION
 ARG MISE_VERSION
 
 RUN set -eux; \
-    [ -n "${AOE_VERSION}" ] || { echo "ERROR: AOE_VERSION build arg is required" >&2; exit 1; }; \
     [ -n "${MISE_VERSION}" ] || { echo "ERROR: MISE_VERSION build arg is required" >&2; exit 1; }; \
     apt-get update; \
     apt-get install --yes --no-install-recommends bind9-dnsutils ca-certificates curl fd-find file git gzip jq libatomic1 lsof make \
@@ -24,14 +22,6 @@ RUN set -eux; \
     fi; \
     rm -rf /var/lib/apt/lists/*; \
     ln -s /usr/bin/fdfind /usr/local/bin/fd; \
-    aoe_version="${AOE_VERSION#v}"; \
-    dpkg --compare-versions "${aoe_version}" ge 1.20.0 || { echo "ERROR: Agent of Empires 1.20.0 or later is required (agent-of-empires#4307), found ${aoe_version}" >&2; exit 1; }; \
-    aoe_url="https://github.com/agent-of-empires/agent-of-empires/releases/download/v${aoe_version}"; \
-    curl -fsSL "${aoe_url}/aoe-linux-amd64.tar.gz" --output /tmp/aoe-linux-amd64.tar.gz; \
-    curl -fsSL "${aoe_url}/aoe-linux-amd64.tar.gz.sha256" --output /tmp/aoe-linux-amd64.tar.gz.sha256; \
-    (cd /tmp && sha256sum --check aoe-linux-amd64.tar.gz.sha256); \
-    tar -xzf /tmp/aoe-linux-amd64.tar.gz -C /tmp aoe-linux-amd64; \
-    install -m 0755 /tmp/aoe-linux-amd64 /usr/local/bin/aoe; \
     mise_version="${MISE_VERSION#v}"; \
     mise_archive="mise-v${mise_version}-linux-x64.tar.gz"; \
     mise_url="https://github.com/jdx/mise/releases/download/v${mise_version}"; \
@@ -62,8 +52,7 @@ RUN set -eux; \
     tar -xJf "/tmp/${node_archive}" --strip-components=1 -C /usr/local; \
     node_major="$(node --version | cut -d. -f1 | tr -d v)"; \
     [ "${node_major}" -ge 22 ] || { echo "ERROR: Node.js 22 or later is required, found $(node --version)" >&2; exit 1; }; \
-    rm -rf /tmp/aoe-linux-amd64 /tmp/aoe-linux-amd64.tar.gz /tmp/aoe-linux-amd64.tar.gz.sha256 \
-        /tmp/mise /tmp/mise-SHASUMS256.txt /tmp/mise.sha256 "/tmp/${mise_archive}" \
+    rm -rf /tmp/mise /tmp/mise-SHASUMS256.txt /tmp/mise.sha256 "/tmp/${mise_archive}" \
         /tmp/yq_linux_amd64 /tmp/yq-checksums-bsd /tmp/yq.sha256 \
         "/tmp/${node_archive}" /tmp/node-SHASUMS256.txt /tmp/node.sha256
 
@@ -76,7 +65,7 @@ RUN chmod 0755 /usr/local/bin/airlock-setup /usr/local/bin/airlock-entrypoint /u
     && sh -n /usr/local/bin/airlock-entrypoint \
     && sh -n /usr/local/bin/airlock-render-config
 
-# DO_NOT_TRACK: AoE vetoes telemetry and skips the web consent modal.
+# DO_NOT_TRACK: tools that honour it (Agent of Empires, T3 Code) send no telemetry; AoE also skips its web consent modal.
 # MISE_USE_VERSIONS_HOST_TRACK: no install beacon to mise-versions.jdx.dev.
 ENV AIRLOCK_IMAGE_FAMILY=airlock-base \
     DO_NOT_TRACK=1 \
@@ -88,4 +77,6 @@ ENV AIRLOCK_IMAGE_FAMILY=airlock-base \
 
 WORKDIR /workspace
 ENTRYPOINT ["/usr/bin/tini", "--", "/usr/local/bin/airlock-entrypoint"]
-CMD ["aoe", "serve"]
+# No front-end here: an empty CMD drops the inherited `bash`, so the entrypoint refuses to start
+# without a command. Front-end images set their own CMD.
+CMD []

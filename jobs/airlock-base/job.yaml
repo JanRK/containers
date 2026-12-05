@@ -3,16 +3,12 @@ mode: local-dockerfile
 registry: ghcr.io/janrk
 platforms:
   - linux/amd64
-tagFormat: "v{version}-aoe{aoe}-m{mise}-b{basestamp}"
+tagFormat: "v{version}-m{mise}-b{basestamp}"
 extraTags: []
 sources:
   - id: version
     method: literal
-    value: "0.1.0"
-  - id: aoe
-    method: githubRelease
-    link: agent-of-empires/agent-of-empires
-    tagPrefixStrip: v
+    value: "0.2.0"
   - id: mise
     method: githubRelease
     link: jdx/mise
@@ -26,11 +22,8 @@ sources:
     tagPrefixStrip: v
 buildArgs:
   BASE_TAG: "{base}"
-  AOE_VERSION: "{aoe}"
   MISE_VERSION: "{mise}"
 test:
-  - entrypoint: aoe
-    args: ["--version"]
   - entrypoint: mise
     args: ["--version"]
   - entrypoint: node
@@ -55,3 +48,8 @@ test:
     args: ["-c", "! docker buildx version >/dev/null 2>&1"]
   - entrypoint: sh
     args: ["-c", "for tool in cloudflared tailscale; do command -v \"$tool\" >/dev/null 2>&1 && exit 1; done; exit 0"]
+  - entrypoint: sh
+    args: ["-c", "! command -v aoe >/dev/null 2>&1"]
+  - entrypoint: sh
+    args: ["-c", "! airlock-entrypoint 2>&1"]
+    expect: "no command given"

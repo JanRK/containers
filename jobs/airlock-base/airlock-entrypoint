@@ -5,6 +5,11 @@ export MISE_DATA_DIR="${MISE_DATA_DIR:-/workspace/.airlock/runtimes}"
 export MISE_CACHE_DIR="${MISE_CACHE_DIR:-/workspace/.airlock/cache}"
 export PATH="${MISE_DATA_DIR}/shims:${PATH:-/usr/local/bin:/usr/bin:/bin}"
 
+if [ "$#" -eq 0 ]; then
+    printf '%s\n' 'airlock-entrypoint: no command given; airlock-base has no front-end, so pass one (for example: aoe serve) or use an image that sets CMD' >&2
+    exit 64
+fi
+
 # The pod points HOME and the XDG bases at the volume; nothing else creates them.
 for dir in "${HOME:-}" "${XDG_CONFIG_HOME:-}" "${XDG_DATA_HOME:-}" "${XDG_STATE_HOME:-}" "${XDG_CACHE_HOME:-}"; do
     if [ -n "$dir" ]; then
@@ -13,11 +18,7 @@ for dir in "${HOME:-}" "${XDG_CONFIG_HOME:-}" "${XDG_DATA_HOME:-}" "${XDG_STATE_
 done
 
 if ! airlock-setup; then
-    printf '%s\n' 'airlock-entrypoint: runtime setup failed; starting dashboard anyway' >&2
-fi
-
-if [ "$#" -eq 0 ]; then
-    set -- aoe serve
+    printf '%s\n' 'airlock-entrypoint: runtime setup failed; starting anyway' >&2
 fi
 
 exec "$@"
