@@ -1,0 +1,40 @@
+name: airlock-opencode-t3
+mode: local-dockerfile
+registry: ghcr.io/janrk
+platforms:
+  - linux/amd64
+# The core's whole tag follows the front-end's, verbatim: its leading `v` labels the opencode
+# version, so there is no constant affix to strip and one source feeds both the tag and FROM.
+tagFormat: "t3{t3}-{core}"
+extraTags: []
+sources:
+  - id: t3
+    method: githubRelease
+    link: pingdotgg/t3code
+    tagPrefixStrip: v
+  - id: core
+    method: localJob
+    link: airlock-opencode-core
+buildArgs:
+  BASE_TAG: "{core}"
+  T3_VERSION: "{t3}"
+test:
+  - entrypoint: opencode
+    args: ["--version"]
+  - entrypoint: sh
+    args: ["-c", "[ \"$(command -v t3)\" = /usr/local/bin/t3 ] && [ \"$(t3 --version)\" = \"t3 v$(cat /opt/t3/VERSION)\" ] && t3 --version"]
+    expect: "t3 v"
+  - entrypoint: sh
+    args: ["-c", "mkdir -p /tmp/t3-smoke && cd /tmp && t3 /tmp/t3-smoke --mode web --no-browser --host 127.0.0.1 --port 37731 >/tmp/t3-smoke.log 2>&1 & pid=$!; i=0; while [ \"$i\" -lt 60 ]; do if curl -fsS http://127.0.0.1:37731/ 2>/dev/null | grep -qi '<!doctype html'; then kill \"$pid\"; echo t3-client-ok; exit 0; fi; i=$((i + 1)); sleep 1; done; kill \"$pid\"; cat /tmp/t3-smoke.log >&2; exit 1"]
+    expect: "t3-client-ok"
+  - entrypoint: sh
+    args: ["-c", "missing=; for package in libnss3 libglib2.0-0t64 libatk1.0-0t64 libatk-bridge2.0-0t64 libatspi2.0-0t64 libdbus-1-3 libx11-6 libxcb1 libxcomposite1 libxdamage1 libxext6 libxfixes3 libxrandr2 libxkbcommon0 libgbm1 libasound2t64 libexpat1 fontconfig fonts-liberation ; do dpkg-query --status \"$package\" 2>/dev/null | grep -qx 'Status: install ok installed' || missing=\"$missing $package\"; done; [ -z \"$missing\" ] || echo \"missing:$missing\" >&2; [ -z \"$missing\" ]"]
+  - entrypoint: sh
+    args: ["-c", "! command -v gh >/dev/null 2>&1"]
+  - entrypoint: sh
+    args: ["-c", "! command -v aoe >/dev/null 2>&1"]
+  - entrypoint: cat
+    args: ["/usr/local/share/airlock/image-family"]
+    expect: airlock-base
+  - entrypoint: sh
+    args: ["-c", "for tool in cloudflared tailscale; do command -v \"$tool\" >/dev/null 2>&1 && exit 1; done; exit 0"]

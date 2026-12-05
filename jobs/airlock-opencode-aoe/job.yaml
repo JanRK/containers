@@ -1,0 +1,33 @@
+name: airlock-opencode-aoe
+mode: local-dockerfile
+registry: ghcr.io/janrk
+platforms:
+  - linux/amd64
+# The core's whole tag follows the front-end's, verbatim: its leading `v` labels the opencode
+# version, so there is no constant affix to strip and one source feeds both the tag and FROM.
+tagFormat: "aoe{aoe}-{core}"
+extraTags: []
+sources:
+  - id: aoe
+    method: githubRelease
+    link: agent-of-empires/agent-of-empires
+    tagPrefixStrip: v
+  - id: core
+    method: localJob
+    link: airlock-opencode-core
+buildArgs:
+  BASE_TAG: "{core}"
+  AOE_VERSION: "{aoe}"
+test:
+  - entrypoint: opencode
+    args: ["--version"]
+  - entrypoint: aoe
+    args: ["--version"]
+  - entrypoint: aoe
+    args: ["acp", "doctor"]
+    expect: "[OK] opencode"
+  - entrypoint: cat
+    args: ["/usr/local/share/airlock/image-family"]
+    expect: airlock-base
+  - entrypoint: sh
+    args: ["-c", "for tool in cloudflared tailscale; do command -v \"$tool\" >/dev/null 2>&1 && exit 1; done; exit 0"]
