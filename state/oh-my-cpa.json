@@ -1,9 +1,9 @@
 {
-  "builtAt": "2026-12-06T19:19:41Z",
-  "builtDigest": "sha256:f88cdce0f496ff0f1ffbee2d79d49657b598a12a9f529a152434ba35de1b49ca",
-  "builtTag": "v0.4.23",
+  "builtAt": "2026-12-07T13:49:41Z",
+  "builtDigest": "sha256:5a96c2c41cb6d3eb8cf942358f686466a42fc39b5db43aafd9510c8ecf5c9fbe",
+  "builtTag": "v0.4.24",
   "name": "oh-my-cpa",
   "resolved": {
-    "version": "v0.4.23"
+    "version": "v0.4.24"
   }
 }
