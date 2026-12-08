@@ -29,11 +29,11 @@
         "entrypoint": "sh"
       },
       {
-        "expect": "airlock-base",
-        "entrypoint": "cat",
         "args": [
           "/usr/local/share/airlock/image-family"
-        ]
+        ],
+        "expect": "airlock-base",
+        "entrypoint": "cat"
       },
       {
         "args": [
@@ -52,7 +52,7 @@
     "recipeDigest": "sha256:89661e25e173f3bc4abb6115169c0800ad0c61484ec4935d8a8ae9b6bcaa2824"
   },
   "configDigest": "sha256:5f04c4f2e468b81fadb93feafa4cf85585c7fc1a489c3e54092e2ba48aa23da1",
-  "desiredAt": "2026-12-08T06:18:19Z",
+  "desiredAt": "2026-12-08T06:48:19Z",
   "firstDesiredAt": "2026-12-08T06:18:19Z",
-  "attempt": 1
+  "attempt": 2
 }
