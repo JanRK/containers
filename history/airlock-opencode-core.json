@@ -1,5 +1,16 @@
 [
   {
+    "builtTag": "v2.4.6-b0.2.0-m2026.12.5-b7.7.1-b0.1.0-b20261123",
+    "resolved": {
+      "opencode": "2.4.6",
+      "base": "v0.2.0-m2026.12.5-b7.7.1-b0.1.0-b20261123",
+      "basestamp": "0.2.0-m2026.12.5-b7.7.1-b0.1.0-b20261123"
+    },
+    "builtDigest": "sha256:e65eec6c1459a01c1a1cba6464ce3acfcfbcd0b76020ba858d553fd089ce348e",
+    "builtAt": "2026-12-08T20:50:03Z",
+    "recipeDigest": "sha256:89661e25e173f3bc4abb6115169c0800ad0c61484ec4935d8a8ae9b6bcaa2824"
+  },
+  {
     "builtTag": "v2.4.6-b0.2.0-m2026.12.5-b7.7.0-b0.1.0-b20261123",
     "resolved": {
       "opencode": "2.4.6",
