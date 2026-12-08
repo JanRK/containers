@@ -1,5 +1,16 @@
 [
   {
+    "builtTag": "v7.7.1-b0.1.0-b20261123",
+    "resolved": {
+      "version": "7.7.1",
+      "base": "v0.1.0-b20261123",
+      "basestamp": "0.1.0-b20261123"
+    },
+    "builtDigest": "sha256:5deeba0c9e737555e16f5713003a82b349ac9f4abece73910cba73055c7fc85c",
+    "builtAt": "2026-12-08T19:50:39Z",
+    "recipeDigest": "sha256:d31e87926b335ccc71214f95b0caba3cff1a395140669fe1d004ffed18282c02"
+  },
+  {
     "builtTag": "v7.7.0-b0.1.0-b20261123",
     "resolved": {
       "version": "7.7.0",

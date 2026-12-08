@@ -1,12 +1,12 @@
 {
-  "builtAt": "2026-11-24T06:50:50Z",
-  "builtDigest": "sha256:e320a46ab31f3805eed994d145d0b5c06fcda879e5f24ef28aa1fe6fe1d09227",
-  "builtTag": "v7.7.0-b0.1.0-b20261123",
+  "builtAt": "2026-12-08T19:50:39Z",
+  "builtDigest": "sha256:5deeba0c9e737555e16f5713003a82b349ac9f4abece73910cba73055c7fc85c",
+  "builtTag": "v7.7.1-b0.1.0-b20261123",
   "name": "pwsh-slim",
   "recipeDigest": "sha256:d31e87926b335ccc71214f95b0caba3cff1a395140669fe1d004ffed18282c02",
   "resolved": {
     "base": "v0.1.0-b20261123",
     "basestamp": "0.1.0-b20261123",
-    "version": "7.7.0"
+    "version": "7.7.1"
   }
 }
