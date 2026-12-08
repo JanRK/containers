@@ -1,12 +1,12 @@
 {
-  "builtAt": "2026-11-30T23:20:34Z",
-  "builtDigest": "sha256:4a91726543e5786ca2d1e57f08d310475ccffda1321b9efe058332cd3724840d",
-  "builtTag": "v0.1.0-node26.14.0-b7.7.0-b0.1.0-b20261123",
+  "builtAt": "2026-12-08T20:21:24Z",
+  "builtDigest": "sha256:136975f73a3c4c22afab75e2a2f13fb3ec7b65403fa23a2248d028e7d2c7f59e",
+  "builtTag": "v0.1.0-node26.14.0-b7.7.1-b0.1.0-b20261123",
   "name": "actions-runner-node",
   "recipeDigest": "sha256:f2f0e6d7c03effe828c3a815833836b0f0b2c19a65d94413a7309c06b39b4948",
   "resolved": {
-    "base": "v7.7.0-b0.1.0-b20261123",
-    "basestamp": "7.7.0-b0.1.0-b20261123",
+    "base": "v7.7.1-b0.1.0-b20261123",
+    "basestamp": "7.7.1-b0.1.0-b20261123",
     "node": "26.14.0",
     "version": "0.1.0"
   }
