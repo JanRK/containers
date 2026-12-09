@@ -1,12 +1,12 @@
 {
-  "builtAt": "2026-12-09T12:50:02Z",
-  "builtDigest": "sha256:7bf18e81bdeb313075e2cb4b6518d6019e00ce65ba4afb3a8ad8203f39f606a3",
-  "builtTag": "v2.5.0-b0.2.0-m2026.12.6-b7.7.1-b0.1.0-b20261123",
+  "builtAt": "2026-12-09T20:50:20Z",
+  "builtDigest": "sha256:53da5a698506345b93a7f7ab3a652b4f22ea8717a84e70a259b6bcd53bb29a75",
+  "builtTag": "v2.5.1-b0.2.0-m2026.12.6-b7.7.1-b0.1.0-b20261123",
   "name": "airlock-opencode-core",
   "recipeDigest": "sha256:89661e25e173f3bc4abb6115169c0800ad0c61484ec4935d8a8ae9b6bcaa2824",
   "resolved": {
     "base": "v0.2.0-m2026.12.6-b7.7.1-b0.1.0-b20261123",
     "basestamp": "0.2.0-m2026.12.6-b7.7.1-b0.1.0-b20261123",
-    "opencode": "2.5.0"
+    "opencode": "2.5.1"
   }
 }

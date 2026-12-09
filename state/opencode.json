@@ -1,10 +1,10 @@
 {
-  "builtAt": "2026-12-09T05:51:49Z",
-  "builtDigest": "sha256:f1055f92c9a7b732e5423cd526e983ff557bb624f6879749eac3fc769f38c4d5",
-  "builtTag": "v2.5.0",
+  "builtAt": "2026-12-09T20:52:14Z",
+  "builtDigest": "sha256:19dc6153dd41f60e6d98b94a4b3749b57af544a60d49a21b9de8c99c087a1dc4",
+  "builtTag": "v2.5.1",
   "name": "opencode",
   "recipeDigest": "sha256:30fbb6f615e3515f1457a99301939b6ec5a31c27d3a895281cfaf21023a459e8",
   "resolved": {
-    "opencode": "2.5.0"
+    "opencode": "2.5.1"
   }
 }
