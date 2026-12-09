@@ -1,5 +1,15 @@
 [
   {
+    "builtTag": "aoe1.27.0-v2.5.0-b0.2.0-m2026.12.5-b7.7.1-b0.1.0-b20261123",
+    "resolved": {
+      "aoe": "1.27.0",
+      "core": "v2.5.0-b0.2.0-m2026.12.5-b7.7.1-b0.1.0-b20261123"
+    },
+    "builtDigest": "sha256:af09910a2df85876b6db05cedfdc37e7bcd98af644e76425a6cf4380616dee72",
+    "builtAt": "2026-12-09T05:49:54Z",
+    "recipeDigest": "sha256:d1485b68d58156308609f5d1c2e16b24d8587f0e9f193498015faffcac679ba3"
+  },
+  {
     "builtTag": "aoe1.27.0-v2.4.6-b0.2.0-m2026.12.5-b7.7.1-b0.1.0-b20261123",
     "resolved": {
       "aoe": "1.27.0",
