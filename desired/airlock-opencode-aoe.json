@@ -1,0 +1,64 @@
+{
+  "plan": {
+    "name": "airlock-opencode-aoe",
+    "mode": "local-dockerfile",
+    "image": "ghcr.io/janrk/airlock-opencode-aoe",
+    "track": "version",
+    "targetTag": "aoe1.27.0-v2.5.0-b0.2.0-m2026.12.6-b7.7.1-b0.1.0-b20261123",
+    "extraTags": [],
+    "resolved": {
+      "aoe": "1.27.0",
+      "core": "v2.5.0-b0.2.0-m2026.12.6-b7.7.1-b0.1.0-b20261123"
+    },
+    "platforms": [
+      "linux/amd64"
+    ],
+    "test": [
+      {
+        "args": [
+          "--version"
+        ],
+        "entrypoint": "opencode"
+      },
+      {
+        "args": [
+          "--version"
+        ],
+        "entrypoint": "aoe"
+      },
+      {
+        "args": [
+          "acp",
+          "doctor"
+        ],
+        "entrypoint": "aoe",
+        "expect": "[OK] opencode"
+      },
+      {
+        "args": [
+          "/usr/local/share/airlock/image-family"
+        ],
+        "entrypoint": "cat",
+        "expect": "airlock-base"
+      },
+      {
+        "args": [
+          "-c",
+          "for tool in cloudflared tailscale; do command -v \"$tool\" >/dev/null 2>&1 && exit 1; done; exit 0"
+        ],
+        "entrypoint": "sh"
+      }
+    ],
+    "buildArgs": {
+      "BASE_TAG": "v2.5.0-b0.2.0-m2026.12.6-b7.7.1-b0.1.0-b20261123",
+      "AOE_VERSION": "1.27.0"
+    },
+    "context": "jobs/airlock-opencode-aoe",
+    "dockerfile": "jobs/airlock-opencode-aoe/Dockerfile",
+    "recipeDigest": "sha256:d1485b68d58156308609f5d1c2e16b24d8587f0e9f193498015faffcac679ba3"
+  },
+  "configDigest": "sha256:e252dfca7a487b83ac139bef0e6cd516634612e38fca1118a7530540ed59cf49",
+  "desiredAt": "2026-12-09T13:18:27Z",
+  "firstDesiredAt": "2026-12-09T13:18:27Z",
+  "attempt": 1
+}
