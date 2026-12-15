@@ -1,9 +1,9 @@
 {
-  "builtAt": "2026-11-15T23:49:56Z",
-  "builtDigest": "sha256:ccf2d666ffe5f8ef2ec96bc40f07757605998c04b78f7d8fdb98a584dd4f5717",
-  "builtTag": "2.44.3",
+  "builtAt": "2026-12-15T01:50:03Z",
+  "builtDigest": "sha256:9816c7236b4ff2b591f0866870943efd56887803bf6fd4e7d7195790933b58d9",
+  "builtTag": "2.44.4",
   "name": "static-web-server",
   "resolved": {
-    "version": "2.44.3"
+    "version": "2.44.4"
   }
 }
