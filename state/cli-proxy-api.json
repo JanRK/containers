@@ -1,9 +1,9 @@
 {
-  "builtAt": "2026-12-16T02:49:24Z",
-  "builtDigest": "sha256:b34fa1e681b027bf58f177e16043fcb6909d895c01cabe10ff70786ce2e4dfd2",
-  "builtTag": "v8.1.28",
+  "builtAt": "2026-12-16T14:19:33Z",
+  "builtDigest": "sha256:7cda7d890f8b72c0502779ebb51579940075baeec4de7aeae5d4458a6c6d2402",
+  "builtTag": "v8.1.29",
   "name": "cli-proxy-api",
   "resolved": {
-    "version": "v8.1.28"
+    "version": "v8.1.29"
   }
 }
