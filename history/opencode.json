@@ -1,5 +1,14 @@
 [
   {
+    "builtTag": "v2.6.1",
+    "resolved": {
+      "opencode": "2.6.1"
+    },
+    "builtDigest": "sha256:79b4646649e4e4a53d85d8a8b24d477d4bb9310ff5d5e8cdddedadf6f8f1d78d",
+    "builtAt": "2026-12-17T13:22:37Z",
+    "recipeDigest": "sha256:30fbb6f615e3515f1457a99301939b6ec5a31c27d3a895281cfaf21023a459e8"
+  },
+  {
     "builtTag": "v2.6.0",
     "resolved": {
       "opencode": "2.6.0"
@@ -238,13 +247,5 @@
     },
     "builtDigest": "sha256:0358d6ae5b14a430702f473077792ec9d0c539add86e05b5e77f2bd688df8662",
     "builtAt": "2026-08-21T12:18:58Z"
-  },
-  {
-    "builtTag": "v1.18.19",
-    "resolved": {
-      "opencode": "1.18.19"
-    },
-    "builtDigest": "sha256:1958c35ff25d11f26f6a2564f821e28ee693ffa949560d192f65972f96a2fe93",
-    "builtAt": "2026-08-20T12:19:46Z"
   }
 ]
