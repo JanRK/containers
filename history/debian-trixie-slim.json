@@ -1,5 +1,13 @@
 [
   {
+    "builtTag": "trixie-20261218-slim",
+    "resolved": {
+      "version": "trixie-20261218-slim"
+    },
+    "builtDigest": "sha256:00c35bfc1a290d7051b4578277483e0d386a7e89d18490173875d510fb2688cb",
+    "builtAt": "2026-12-19T02:50:46Z"
+  },
+  {
     "builtTag": "trixie-20261123-slim",
     "resolved": {
       "version": "trixie-20261123-slim"

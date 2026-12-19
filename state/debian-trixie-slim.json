@@ -1,9 +1,9 @@
 {
-  "builtAt": "2026-11-24T05:51:08Z",
-  "builtDigest": "sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
-  "builtTag": "trixie-20261123-slim",
+  "builtAt": "2026-12-19T02:50:46Z",
+  "builtDigest": "sha256:00c35bfc1a290d7051b4578277483e0d386a7e89d18490173875d510fb2688cb",
+  "builtTag": "trixie-20261218-slim",
   "name": "debian-trixie-slim",
   "resolved": {
-    "version": "trixie-20261123-slim"
+    "version": "trixie-20261218-slim"
   }
 }
