@@ -1,12 +1,12 @@
 {
-  "builtAt": "2026-12-13T04:50:07Z",
-  "builtDigest": "sha256:40d28ffa61519be368db5620847cfb1ccaeb3774f8da9f3cba85a44f3ce435f1",
-  "builtTag": "v0.1.0-yq4.55.1-b7.7.1-b0.1.0-b20261123",
+  "builtAt": "2026-12-19T04:19:57Z",
+  "builtDigest": "sha256:d42e624ca04c973050bbea35b7f6e3c65fa2b8de8699f836ae166de434803c80",
+  "builtTag": "v0.1.0-yq4.55.1-b7.7.1-b0.1.0-b20261218",
   "name": "actions-runner",
   "recipeDigest": "sha256:0119a6aebeed70782088966e4d991ab9f329ed760a997e7f0e61447068ed0cf2",
   "resolved": {
-    "base": "v7.7.1-b0.1.0-b20261123",
-    "basestamp": "7.7.1-b0.1.0-b20261123",
+    "base": "v7.7.1-b0.1.0-b20261218",
+    "basestamp": "7.7.1-b0.1.0-b20261218",
     "version": "0.1.0",
     "yq": "4.55.1"
   }
