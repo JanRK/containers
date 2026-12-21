@@ -1,5 +1,15 @@
 [
   {
+    "builtTag": "v0.15.3",
+    "resolved": {
+      "mcpproxy": "0.15.3",
+      "uv": "0.14.0"
+    },
+    "builtDigest": "sha256:5ebf41fe380fdac6c11f09066e13b1b0b867cbcde89d67ea4a55512ec430b2d3",
+    "builtAt": "2026-12-21T21:49:23Z",
+    "recipeDigest": "sha256:53453e8b05292d7c40f1ad47c42efb8d71f5e23904c3cd32905950ba0eb705e7"
+  },
+  {
     "builtTag": "v0.15.2",
     "resolved": {
       "mcpproxy": "0.15.2",
