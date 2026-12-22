@@ -1,13 +1,17 @@
 {
-  "builtAt": "2026-12-19T04:19:57Z",
-  "builtDigest": "sha256:d42e624ca04c973050bbea35b7f6e3c65fa2b8de8699f836ae166de434803c80",
-  "builtTag": "v0.1.0-yq4.55.1-b7.7.1-b0.1.0-b20261218",
+  "builtAt": "2026-12-22T19:39:42Z",
+  "builtDigest": "sha256:4ba1ef123dc45427314e720bc3a2779622dd0fa86beafabb4b6913796e44d46e",
+  "builtTag": "v0.2.0-yq4.55.1-h4.3.3-b7.7.1-b0.1.0-b20261218",
   "name": "actions-runner",
-  "recipeDigest": "sha256:0119a6aebeed70782088966e4d991ab9f329ed760a997e7f0e61447068ed0cf2",
+  "recipeDigest": "sha256:541e2bc312c2b8222416e63ca59e66f22b13ab5217b0304d0a370fe384a64a7a",
   "resolved": {
     "base": "v7.7.1-b0.1.0-b20261218",
     "basestamp": "7.7.1-b0.1.0-b20261218",
-    "version": "0.1.0",
+    "helm": "4.3.3",
+    "k8s": "1.36.5",
+    "kubeconform": "0.8.0",
+    "node": "26.15.1",
+    "version": "0.2.0",
     "yq": "4.55.1"
   }
 }
