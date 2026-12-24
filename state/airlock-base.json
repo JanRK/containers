@@ -1,13 +1,13 @@
 {
-  "builtAt": "2026-12-23T18:20:29Z",
-  "builtDigest": "sha256:82f671e29c37a9611b9577e752fe38b923d980bda06f43714ad2aeb74fd65444",
-  "builtTag": "v0.2.0-m2026.12.16-b7.7.1-b0.1.0-b20261218",
+  "builtAt": "2026-12-24T22:51:09Z",
+  "builtDigest": "sha256:547242e478ea8522282d7c4361ceb3cf815843787951e6e1a72f4156ffb1e5af",
+  "builtTag": "v0.2.0-m2026.12.17-b7.7.1-b0.1.0-b20261218",
   "name": "airlock-base",
   "recipeDigest": "sha256:2e071c7f58391eaf9f034020f86ebfe0a1ec4eb15b9ba8b41159abe1693bdc71",
   "resolved": {
     "base": "v7.7.1-b0.1.0-b20261218",
     "basestamp": "7.7.1-b0.1.0-b20261218",
-    "mise": "2026.12.16",
+    "mise": "2026.12.17",
     "version": "0.2.0"
   }
 }
