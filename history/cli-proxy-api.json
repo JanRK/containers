@@ -1,5 +1,13 @@
 [
   {
+    "builtTag": "v8.1.38",
+    "resolved": {
+      "version": "v8.1.38"
+    },
+    "builtDigest": "sha256:0d70c7f81244a8a90e9a3925325f9cf26a3b420b76cecf3a65a9d52e80405057",
+    "builtAt": "2026-12-25T13:19:28Z"
+  },
+  {
     "builtTag": "v8.1.37",
     "resolved": {
       "version": "v8.1.37"
@@ -230,13 +238,5 @@
     },
     "builtDigest": "sha256:bc5d5d5657b3d431df9cbc59f42897c443df87a05ea25e290f79a383f2eefd36",
     "builtAt": "2026-12-01T00:19:31Z"
-  },
-  {
-    "builtTag": "v8.1.8",
-    "resolved": {
-      "version": "v8.1.8"
-    },
-    "builtDigest": "sha256:29717a242f16aa12256b36a2d86f5ac7bbfe2dd002f23ce66eeb27fddbc096c0",
-    "builtAt": "2026-11-27T15:19:52Z"
   }
 ]
