@@ -73,15 +73,15 @@
       }
     ],
     "buildArgs": {
-      "BASE_TAG": "v2.6.7-b0.2.0-m2026.12.18-b7.7.1-b0.1.0-b20261218",
-      "T3_VERSION": "0.1.18"
+      "T3_VERSION": "0.1.18",
+      "BASE_TAG": "v2.6.7-b0.2.0-m2026.12.18-b7.7.1-b0.1.0-b20261218"
     },
     "context": "jobs/airlock-opencode-t3",
     "dockerfile": "jobs/airlock-opencode-t3/Dockerfile",
     "recipeDigest": "sha256:bcb1fe66b57c53604b59b7b43b49351f891f9e6db0c6c8b0d10139347eec5af5"
   },
   "configDigest": "sha256:a0071ae3b3eb920916835cc31ee9fc7702889077779c01c3d7b9639c953a94eb",
-  "desiredAt": "2026-12-26T01:17:33Z",
+  "desiredAt": "2026-12-26T01:47:34Z",
   "firstDesiredAt": "2026-12-26T00:47:33Z",
-  "attempt": 2
+  "attempt": 3
 }
